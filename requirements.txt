@@ -1,0 +1,10 @@
+# GUI toolkit (Qt 6 for Python). "Essentials" is the core of PySide6 (QtCore/QtGui/QtWidgets...)
+# without the large add-on modules this app does not use.
+PySide6-Essentials>=6.6,<7
+
+# System tools used at runtime (installed with apt, not pip):
+#   pulseaudio-utils (pactl, parec, paplay)  - preinstalled on Linux Mint 22
+#   pipewire-bin, wireplumber (pw-record, pw-play, wpctl, pw-cli)
+#   alsa-utils (amixer, arecord, aplay)
+#   libnotify-bin (notify-send)
+#   libxcb-cursor0 (needed by Qt >= 6.5 to open windows on X11)

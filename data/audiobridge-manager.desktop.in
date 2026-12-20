@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=AudioBridge Manager
+GenericName=Audio Device Manager
+Comment=Manage, monitor and troubleshoot audio input and output devices
+Exec=@LAUNCHER@
+Icon=audiobridge-manager
+Terminal=false
+Categories=AudioVideo;Audio;Mixer;
+Keywords=audio;microphone;pipewire;alsa;obs;sound;input;output;
+StartupNotify=true
+StartupWMClass=audiobridge-manager

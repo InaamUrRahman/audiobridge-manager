@@ -1,0 +1,6 @@
+numid=6,iface=MIXER,name='Capture Source'
+  ; type=ENUMERATED,access=rw------,values=1,items=3
+  ; Item #0 'Internal Mic'
+  ; Item #1 'Headset Mic'
+  ; Item #2 'Headphone Mic'
+  : values=0

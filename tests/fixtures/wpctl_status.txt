@@ -1,0 +1,63 @@
+PipeWire 'pipewire-0' [1.0.5, user@host, cookie:972163696]
+ └─ Clients:
+        32. pipewire                            [1.0.5, user@host, pid:1314]
+        34. WirePlumber                         [1.0.5, user@host, pid:1312]
+        35. WirePlumber [export]                [1.0.5, user@host, pid:1312]
+        54. Cinnamon Volume Control Media Keys  [1.0.5, user@host, pid:1439]
+        55. Blueman                             [1.0.5, user@host, pid:1694]
+        56. Cinnamon Volume Control             [1.0.5, user@host, pid:1602]
+        57. Muffin                              [1.0.5, user@host, pid:1602]
+        58. xdg-desktop-portal                  [1.0.5, user@host, pid:3025]
+        60. Firefox                             [1.0.5, user@host, pid:65366]
+        62. speech-dispatcher-dummy             [1.0.5, user@host, pid:55403]
+        66. Claude                              [1.0.5, user@host, pid:62043]
+        77. wpctl                               [1.0.5, user@host, pid:144581]
+        92. OBS                                 [1.0.5, user@host, pid:2]
+
+Audio
+ ├─ Devices:
+ │      44. Built-in Audio                      [alsa]
+ │  
+ ├─ Sinks:
+ │  *   51. Built-in Audio Analog Stereo        [vol: 0.41]
+ │  
+ ├─ Sink endpoints:
+ │  
+ ├─ Sources:
+ │  *   52. Built-in Audio Analog Stereo        [vol: 1.00]
+ │  
+ ├─ Source endpoints:
+ │  
+ └─ Streams:
+        64. speech-dispatcher-dummy                                     
+             61. output_FR       > ALC3204 Analog:playback_FR	[init]
+             63. output_FL       > ALC3204 Analog:playback_FL	[init]
+        69. OBS                                                         
+             80. monitor_FR     
+             82. input_FL        < ALC3204 Analog:capture_FL	[active]
+             85. input_FR        < ALC3204 Analog:capture_FR	[active]
+             96. monitor_FL     
+        87. OBS                                                         
+             67. monitor_FR     
+             73. input_FL        < ALC3204 Analog:monitor_FL	[active]
+             88. monitor_FL     
+             97. input_FR        < ALC3204 Analog:monitor_FR	[active]
+
+Video
+ ├─ Devices:
+ │      42. Integrated_Webcam_HD                [v4l2]
+ │      43. Integrated_Webcam_HD                [v4l2]
+ │  
+ ├─ Sinks:
+ │  
+ ├─ Sink endpoints:
+ │  
+ ├─ Sources:
+ │  *   45. Integrated_Webcam_HD (V4L2)        
+ │  
+ ├─ Source endpoints:
+ │  
+ └─ Streams:
+
+Settings
+ └─ Default Configured Node Names:
